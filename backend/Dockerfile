@@ -1,5 +1,5 @@
 # Build stage
-FROM gradle:8.12-jdk21 AS build
+FROM gradle:9.5-jdk21 AS build
 
 WORKDIR /app
 
